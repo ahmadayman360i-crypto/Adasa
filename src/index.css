@@ -1,0 +1,24 @@
+@import "tailwindcss";
+body {
+  font-family: "Tajawal", sans-serif;
+}
+/* Standard CSS Alternative */
+.nav-pill-link {
+  font-size: 0.875rem;
+  color: #d1d5db;
+  font-weight: 500;
+  padding: 0.5rem 1.25rem;
+  border-radius: 9999px;
+  transition: all 200ms ease-in-out;
+}
+
+.nav-pill-link:hover {
+  color: #ffffff;
+}
+
+.nav-pill-link.active {
+  background-color: #FF5B00;
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
